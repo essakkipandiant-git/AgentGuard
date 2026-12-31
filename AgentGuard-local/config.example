@@ -1,0 +1,3 @@
+# Copy to .env.local in this directory. Supply the project's public client configuration only.
+SUPABASE_URL=https://your-project-ref.supabase.co
+SUPABASE_PUBLISHABLE_KEY=sb_publishable_replace_me

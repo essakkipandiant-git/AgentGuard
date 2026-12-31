@@ -1,0 +1,23 @@
+{
+  "type": "module",
+  "name": "agentguard-local",
+  "private": true,
+  "engines": {
+    "node": ">=24.11"
+  },
+  "scripts": {
+    "setup": "node setup.mjs",
+    "start": "node server.mjs",
+    "test": "node --test test.mjs cloud.test.mjs",
+    "dev": "node --watch server.mjs"
+  },
+  "overrides": {
+    "cmake-js": {
+      "tar": "8.2.2"
+    }
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "2.121.0",
+    "node-llama-cpp": "3.22.5"
+  }
+}
